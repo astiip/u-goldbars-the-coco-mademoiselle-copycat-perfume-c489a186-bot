@@ -1,5 +1,5 @@
-# Citrus-rose perfume, inspired by public notes, mixed at home.
-# Layers go in base first so the bright top stays sparkling.
+# Citrus-rose perfume from public notes, mixed at home in minutes.
+# Base first, heart second, top last: that keeps the opening bright.
 import os
 
 TEXT = """Citrus Rose, After Rain — bright like the designer scent, mixed in your kitchen.
